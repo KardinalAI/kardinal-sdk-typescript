@@ -122,9 +122,9 @@ describe("version, auth check, init", () => {
         "final state",
         `(SDK ${SDK_VERSION})`,
         "https://developers.kardinal.ai/llms.txt",
-        "https://developers.kardinal.ai/getting-started/agent-modeling-checklist",
+        "https://developers.kardinal.ai/getting-started/agent-modeling-checklist.md",
         "- Integrating Kardinal into an application? Start with Integration paths. It lists the sections to read, in order: https://developers.kardinal.ai/getting-started/integration-paths",
-        "- Start here if you're an AI agent (the modeling rules that Integration paths sends you to first): https://developers.kardinal.ai/getting-started/agent-modeling-checklist",
+        "- Start here if you're an AI agent (the modeling rules that Integration paths sends you to first): https://developers.kardinal.ai/getting-started/agent-modeling-checklist.md",
         "- Every page of the docs, for an agent: https://developers.kardinal.ai/llms.txt",
       ]) {
         expect(text).toContain(part);
