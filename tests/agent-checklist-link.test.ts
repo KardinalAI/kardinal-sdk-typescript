@@ -2,7 +2,7 @@
  * With the SDK installed, a coding agent reads the SDK instead of the docs.
  * The README and the comment of the package entry point are what it opens
  * first, so both link to the docs page that lists the questions to ask the
- * client before modeling a plan. They link to the `.md` address, which
+ * business whose tours you plan. They link to the `.md` address, which
  * returns the full page.
  */
 import { readFileSync } from "node:fs";
