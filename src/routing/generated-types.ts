@@ -718,6 +718,8 @@ export interface components {
             /**
              * @description Mode of transport and its travel constraints. Each type exposes different parameters; `truck` is the richest (weight, dimensions, hazardous goods, toll/tunnel/highway avoidance). See the individual `VehicleProfile*` schemas for the full parameter list of each mode. Only the `fly` profile reads `kmph`.
              *
+             *     > **When to use.** Pick `car` for a van with a gross weight of 3.5 t or less, such as a panel van. Pick `truck` for a heavier vehicle, such as a lorry. Decide on the weight, not on a word in the vehicle's name.
+             *
              *     > **Modelling pitfall.** A road profile accepts `kmph` without an error or a warning. It then ignores the value.
              */
             vehicleProfile: components["schemas"]["VehicleProfileFly"] | components["schemas"]["VehicleProfilePedestrian"] | components["schemas"]["VehicleProfileBicycle"] | components["schemas"]["VehicleProfileScooter"] | components["schemas"]["VehicleProfileMotorbike"] | components["schemas"]["VehicleProfileCar"] | components["schemas"]["VehicleProfileTruck"];
